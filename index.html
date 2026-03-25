@@ -1,5 +1,4 @@
-
-   <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -11,7 +10,7 @@
 <style>
 body {
     margin: 0;
-    font-family: Georgia, serif;
+    font-family: 'Georgia', serif;
     background: linear-gradient(135deg, #0A1F44, #142850);
     display: flex;
     justify-content: center;
@@ -59,21 +58,20 @@ button {
 
 /* CARTÃO */
 .card {
-    width: 360px;
-    padding: 30px 20px;
-    border-radius: 16px;
-    background: linear-gradient(180deg, #ffffff, #f5f5f5);
+    width: 350px;
+    padding: 25px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #ffffff, #f1f1f1);
     color: #0A1F44;
     box-shadow: 0px 15px 40px rgba(0,0,0,0.5);
     display: none;
     margin-top: 20px;
     position: relative;
-    border: 3px solid #D4AF37;
 }
 
 /* LOGO */
 .logo {
-    width: 70px;
+    width: 60px;
     margin-bottom: 10px;
 }
 
@@ -81,7 +79,6 @@ button {
 .texto {
     font-size: 16px;
     line-height: 1.6;
-    margin-top: 10px;
 }
 
 /* RODAPÉ */
@@ -92,10 +89,10 @@ button {
 }
 
 /* ASSINATURA */
-.assinatura img {
-    width: 120px;
-    margin-top: 15px;
-    opacity: 0.85;
+.assinatura {
+    margin-top: 20px;
+    font-size: 11px;
+    opacity: 0.6;
 }
 </style>
 </head>
@@ -110,16 +107,20 @@ button {
 
     <div class="card" id="cartao">
 
+        <!-- LOGO -->
         <img src="logo.png" class="logo">
 
+        <!-- TEXTO -->
         <div class="texto" id="texto"></div>
 
+        <!-- RODAPÉ -->
         <div class="footer">
             Salmos 133 – Oh! quão bom e quão suave é que os irmãos vivam em união.
         </div>
 
+        <!-- ASSINATURA -->
         <div class="assinatura">
-            <img src="assinatura.png">
+            Criado por Pedrício Paulo
         </div>
 
     </div>
@@ -160,3 +161,4 @@ function baixar() {
 
 </body>
 </html>
+ 
